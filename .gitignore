@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+.idea/
+*.pyc
+
+# Private files
+*Clinicnotes*
+*Grades-General_Physics*
+*HW4*
+*Random*
+*Seating*
+*balloons*
+*glengary*
+*trillion*
+*wheatstone*
+*circuit*
